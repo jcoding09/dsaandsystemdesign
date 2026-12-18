@@ -10,3 +10,4 @@
 7. [jcoding09 – GitHub Repositories](https://github.com/jcoding09?tab=repositories)
 8. [System Design Repos GH by Karan Pratap Singh](https://github.com/karanpratapsingh/system-design)
 9. [System Design Repos Website by Karan Pratap Singh](https://leanpub.com/systemdesign)
+10. [Real-World System Design Case Studies](https://jcoding09.github.io/dsaandsystemdesign/index/index-0001.html)
